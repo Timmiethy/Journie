@@ -448,7 +448,7 @@ All current routes are prefixed with `/api`.
 - `POST /api/transcribe`
   - guarded
   - multipart upload with `audio`
-  - uses OpenAI Whisper when configured
+  - uses OpenAI gpt-transcribe when configured
   - falls back to a deterministic transcript string when OpenAI is unavailable or fails
 
 ### Journals
