@@ -25,7 +25,7 @@ export class TranscribeService {
 
       const transcription = await openai.audio.transcriptions.create({
         file: audioFile,
-        model: 'whisper-1',
+        model: 'gpt-transcribe',
       });
 
       const transcript = transcription.text?.trim();
